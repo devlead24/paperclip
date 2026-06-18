@@ -1,5 +1,9 @@
 # @paperclipai/adapter-cursor-local
 
+## Unreleased
+
+- DevEngineer pilot loop verified end-to-end (PTE-15): worktree provisioned, branch matches, push to fork succeeded.
+
 ## 0.3.1
 
 ### Patch Changes
